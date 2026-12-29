@@ -9,7 +9,7 @@ on:
       aqua-version:
         type: string
         # renovate: datasource=github-releases depName=aquaproj/aqua
-        default: v2.66.6
+        default: v2.66.7
       zizmor-version:
         description: >
           zizmor-action の support/versions に載っている版しか使えない。
